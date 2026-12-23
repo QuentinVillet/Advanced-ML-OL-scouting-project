@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+roles_*.csv
+# my journals (kept local, not on GitHub)
+journal*.md
+journal*.md
