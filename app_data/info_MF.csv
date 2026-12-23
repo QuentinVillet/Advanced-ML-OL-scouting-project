@@ -1,0 +1,491 @@
+Player,Squad,Comp,Age,Pos,Min,value_m
+Himad Abdelli,Angers,fr Ligue 1,24.0,"MF,FW",2842,7.0
+Zakaria Aboukhlal,Toulouse,fr Ligue 1,24.0,"MF,FW",1901,12.0
+Tyler Adams,Bournemouth,eng Premier League,25.0,MF,1965,18.0
+Yacine Adli,Fiorentina,it Serie A,24.0,MF,1219,11.0
+Lucien Agoume,Sevilla,es La Liga,22.0,MF,2114,8.0
+Jean-Eudes Aholou,Angers,fr Ligue 1,30.0,MF,1959,0.8
+Jean-Daniel Akpa-Akpro,Monza,it Serie A,31.0,MF,966,0.5
+Carles Aleñá,Alavés,es La Liga,26.0,"MF,FW",1090,2.5
+Thiago Almada,Lyon,fr Ligue 1,23.0,"MF,FW",951,25.0
+Domingos André Ribeiro Almeida,Valencia,es La Liga,24.0,"MF,FW",1977,10.0
+Sergi Altimira,Betis,es La Liga,22.0,MF,1972,15.0
+Edson Álvarez,West Ham,eng Premier League,26.0,MF,1772,25.0
+Hugo Álvarez,Celta Vigo,es La Liga,21.0,"MF,DF",1572,7.5
+Selim Amallah,Valladolid,es La Liga,27.0,MF,1376,1.6
+Nadiem Amiri,Mainz 05,de Bundesliga,27.0,MF,2473,20.0
+Elliot Anderson,Nott'ham Forest,eng Premier League,21.0,MF,2728,32.0
+André,Wolves,eng Premier League,23.0,MF,2472,28.0
+Benjamin André,Lille,fr Ligue 1,33.0,MF,2692,5.0
+Robert Andrich,Leverkusen,de Bundesliga,29.0,"MF,DF",1598,9.0
+Faustino Anjorin,Empoli,it Serie A,22.0,MF,1114,
+Anuar,Valladolid,es La Liga,29.0,"MF,FW",1720,0.9
+Mauro Arambarri,Getafe,es La Liga,28.0,MF,2661,12.0
+Joe Aribo,Southampton,eng Premier League,28.0,"MF,DF",2013,6.0
+Hákon Arnar Haraldsson,Lille,fr Ligue 1,21.0,"MF,FW",1755,18.0
+Maximilian Arnold,Wolfsburg,de Bundesliga,30.0,MF,2356,5.0
+Kristjan Asllani,Inter,it Serie A,22.0,MF,980,13.0
+Valentin Atangana Edoa,Reims,fr Ligue 1,18.0,MF,2854,10.0
+Arthur Atta,Udinese,it Serie A,21.0,"MF,FW",1251,8.0
+Yasin Ayari,Brighton,eng Premier League,20.0,MF,1965,22.0
+Neil El Aynaoui,Lens,fr Ligue 1,23.0,MF,1588,15.0
+Shavy Babicka,Toulouse,fr Ligue 1,24.0,"MF,FW",1186,2.5
+Milan Badelj,Genoa,it Serie A,35.0,MF,1472,0.8
+Alex Baena,Villarreal,es La Liga,23.0,"MF,FW",2595,55.0
+Stefan Bajcetic,Las Palmas,es La Liga,19.0,"MF,DF",969,9.0
+Dilane Bakwa,Strasbourg,fr Ligue 1,21.0,"MF,DF",2497,25.0
+Carlos Baleba,Brighton,eng Premier League,20.0,MF,2661,40.0
+Valentín Barco,Strasbourg,fr Ligue 1,20.0,"MF,DF",1157,12.0
+Nicolò Barella,Inter,it Serie A,27.0,MF,2456,75.0
+Enzo Barrenechea,Valencia,es La Liga,23.0,MF,2191,10.0
+Ander Barrenetxea,Real Sociedad,es La Liga,22.0,"MF,FW",1263,15.0
+Pablo Barrios,Atlético Madrid,es La Liga,21.0,MF,2330,55.0
+Christoph Baumgartner,RB Leipzig,de Bundesliga,24.0,MF,1610,12.0
+Adrian Beck,Heidenheim,de Bundesliga,27.0,"MF,FW",1598,2.0
+Donny van de Beek,Girona,es La Liga,27.0,MF,1421,5.0
+Reda Belahyane,Hellas Verona,it Serie A,20.0,MF,1658,10.0
+Haris Belkebla,Angers,fr Ligue 1,30.0,MF,1792,2.0
+Yassin Belkhdim,Angers,fr Ligue 1,22.0,MF,1523,1.0
+Jean-Ricner Bellegarde,Wolves,eng Premier League,26.0,"MF,FW",1677,18.0
+Jude Bellingham,Real Madrid,es La Liga,21.0,MF,2488,180.0
+Fran Beltrán,Celta Vigo,es La Liga,25.0,MF,2421,8.0
+Eliesse Ben Seghir,Monaco,fr Ligue 1,19.0,"MF,FW",1750,28.0
+Rodrigo Bentancur,Tottenham,eng Premier League,27.0,MF,1645,30.0
+Sander Berge,Fulham,eng Premier League,26.0,MF,2224,25.0
+Lucas Bergvall,Tottenham,eng Premier League,18.0,MF,1212,38.0
+Adrian Bernabe,Parma,it Serie A,23.0,MF,1453,15.0
+Matúš Bero,Bochum,de Bundesliga,28.0,MF,2565,3.0
+Alessandro Bianco,Monza,it Serie A,21.0,MF,2600,5.0
+Tom Bischof,Hoffenheim,de Bundesliga,19.0,"MF,FW",2559,30.0
+Yves Bissouma,Tottenham,eng Premier League,27.0,MF,1408,25.0
+Leonardo Bittencourt,Werder Bremen,de Bundesliga,30.0,MF,982,1.5
+Antonio Blanco,Alavés,es La Liga,24.0,MF,2727,10.0
+Ludovic Blas,Rennes,fr Ligue 1,26.0,"MF,FW",2293,18.0
+Jeremie Boga,Nice,fr Ligue 1,27.0,"MF,FW",1054,10.0
+Warren Bondo,Monza,it Serie A,20.0,MF,1618,10.0
+Ayyoub Bouaddi,Lille,fr Ligue 1,16.0,MF,1151,28.0
+Badredine Bouanani,Nice,fr Ligue 1,19.0,"MF,FW",1099,7.0
+Benjamin Bouchouari,Saint-Étienne,fr Ligue 1,22.0,MF,1772,5.0
+Hicham Boudaoui,Nice,fr Ligue 1,24.0,MF,2435,15.0
+Carlo Boukhalfa,St. Pauli,de Bundesliga,25.0,MF,1646,2.0
+Julian Brandt,Dortmund,de Bundesliga,28.0,MF,2303,25.0
+Darko Brašanac,Leganés,es La Liga,32.0,MF,1617,0.5
+Marco Brescianini,Atalanta,it Serie A,24.0,MF,991,8.0
+Gianluca Busio,Venezia,it Serie A,22.0,MF,2518,6.0
+Liberato Cacace,Empoli,it Serie A,23.0,"MF,DF",2230,3.0
+Moisés Caicedo,Chelsea,eng Premier League,22.0,"MF,DF",3351,90.0
+Jens Cajuste,Ipswich Town,eng Premier League,24.0,MF,1959,12.0
+Hakan Çalhanoğlu,Inter,it Serie A,30.0,MF,1879,30.0
+Lamine Camara,Monaco,fr Ligue 1,20.0,MF,2054,22.0
+Mahdi Camara,Brest,fr Ligue 1,26.0,"MF,FW",2659,9.0
+Eduardo Camavinga,Real Madrid,es La Liga,21.0,"MF,DF",1102,60.0
+José Campaña,Las Palmas,es La Liga,31.0,MF,1189,0.9
+Gianluca Caprari,Monza,it Serie A,31.0,"MF,FW",1651,4.0
+Maxence Caqueret,Como,it Serie A,24.0,MF,1087,16.0
+Johnny Cardoso,Betis,es La Liga,22.0,MF,2144,25.0
+Sergio Carreira,Celta Vigo,es La Liga,23.0,"MF,DF",1656,4.0
+Cesare Casadei,Torino,it Serie A,21.0,MF,1017,15.0
+Marc Casado,Barcelona,es La Liga,20.0,MF,1611,30.0
+Casemiro,Manchester Utd,eng Premier League,32.0,MF,1494,10.0
+Cristian Cásseres Jr.,Toulouse,fr Ligue 1,24.0,MF,2696,6.0
+Danilo Cataldi,Fiorentina,it Serie A,29.0,MF,1712,3.5
+Dani Ceballos,Real Madrid,es La Liga,27.0,MF,1215,10.0
+Fares Chaïbi,Eint Frankfurt,de Bundesliga,21.0,"MF,FW",1013,9.0
+Pedro Chirivella,Nantes,fr Ligue 1,27.0,MF,2348,5.0
+Joris Chotard,Montpellier,fr Ligue 1,22.0,MF,1892,6.0
+Ryan Christie,Bournemouth,eng Premier League,29.0,MF,2117,10.0
+Pathé Ciss,Rayo Vallecano,es La Liga,30.0,"MF,DF",2140,2.0
+Djaoui Cissé,Rennes,fr Ligue 1,20.0,MF,1121,8.0
+Seydouba Cissé,Leganés,es La Liga,23.0,MF,2435,
+Patrick Ciurria,Monza,it Serie A,29.0,"MF,DF",1111,1.5
+Alexis Claude-Maurice,Augsburg,de Bundesliga,26.0,"MF,FW",2109,12.0
+Santi Comesaña,Villarreal,es La Liga,27.0,MF,2560,8.0
+Lewis Cook,Bournemouth,eng Premier League,27.0,"MF,DF",2978,15.0
+Coba da Costa,Getafe,es La Liga,22.0,"MF,FW",1006,3.0
+Samu Costa,Mallorca,es La Liga,23.0,MF,2649,15.0
+Lassana Coulibaly,Lecce,it Serie A,28.0,MF,2667,2.5
+Bryan Cristante,Roma,it Serie A,29.0,MF,2045,7.0
+Matheus Cunha,Wolves,eng Premier League,25.0,"MF,FW",2597,60.0
+Lucas Da Cunha,Como,it Serie A,23.0,MF,2613,10.0
+Mikkel Damsgaard,Brentford,eng Premier League,24.0,"MF,FW",2911,28.0
+Kévin Danois,Auxerre,fr Ligue 1,20.0,MF,1460,8.0
+Bence Dárdai,Wolfsburg,de Bundesliga,18.0,MF,1304,12.0
+Sergi Darder,Mallorca,es La Liga,30.0,"MF,FW",2744,4.0
+Kevin De Bruyne,Manchester City,eng Premier League,33.0,"MF,FW",1702,20.0
+Charles De Ketelaere,Atalanta,it Serie A,23.0,"MF,FW",2070,35.0
+Rodrigo De Paul,Atlético Madrid,es La Liga,30.0,MF,2106,25.0
+Alessandro Deiola,Cagliari,it Serie A,28.0,MF,1432,1.6
+Fisayo Dele-Bashiru,Lazio,it Serie A,23.0,"MF,FW",947,7.5
+Boulaye Dia,Lazio,it Serie A,27.0,"MF,FW",2177,15.0
+Amad Diallo,Manchester Utd,eng Premier League,22.0,"MF,FW",1901,45.0
+Habib Diarra,Strasbourg,fr Ligue 1,20.0,"MF,FW",2352,20.0
+Pedro Díaz,Rayo Vallecano,es La Liga,26.0,MF,1211,3.0
+Eren Dinkçi,Freiburg,de Bundesliga,22.0,"MF,FW",1196,8.0
+Sofiane Diop,Nice,fr Ligue 1,24.0,"MF,FW",1064,10.0
+Andy Diouf,Lens,fr Ligue 1,21.0,MF,2225,15.0
+Nicolás Domínguez,Nott'ham Forest,eng Premier League,26.0,"MF,FW",1963,18.0
+Niklas Dorsch,Heidenheim,de Bundesliga,26.0,MF,1335,3.5
+Abdoulaye Doucouré,Everton,eng Premier League,31.0,MF,2564,7.0
+Douglas,Nantes,fr Ligue 1,27.0,MF,2307,6.0
+Issa Doumbia,Venezia,it Serie A,20.0,MF,939,
+Kamory Doumbia,Brest,fr Ligue 1,21.0,"MF,FW",1322,4.0
+Flynn Downes,Southampton,eng Premier League,25.0,MF,2151,13.0
+Ondrej Duda,Hellas Verona,it Serie A,29.0,MF,2395,3.5
+Alfred Duncan,Venezia,it Serie A,31.0,MF,957,4.0
+Éderson,Atalanta,it Serie A,25.0,MF,2881,50.0
+Maximilian Eggestein,Freiburg,de Bundesliga,27.0,MF,2845,10.0
+Jurgen Ekkelenkamp,Udinese,it Serie A,24.0,MF,1892,7.0
+Pierre Ekwah Elimby,Saint-Étienne,fr Ligue 1,22.0,MF,2575,
+Yannik Engelhardt,Como,it Serie A,23.0,"MF,DF",1164,6.0
+Christian Eriksen,Manchester Utd,eng Premier League,32.0,MF,1061,4.0
+Dario Essugo,Las Palmas,es La Liga,19.0,MF,1938,20.0
+Edu Expósito,Espanyol,es La Liga,27.0,MF,1045,3.0
+Eberechi Eze,Crystal Palace,eng Premier League,26.0,"MF,FW",2588,55.0
+Giovanni Fabbian,Bologna,it Serie A,21.0,MF,1023,12.0
+Nicolò Fagioli,Fiorentina,it Serie A,23.0,MF,962,18.0
+Khalil Fayad,Montpellier,fr Ligue 1,20.0,"MF,FW",1028,5.0
+Jacopo Fazzini,Empoli,it Serie A,21.0,MF,1383,10.0
+Mattia Felici,Cagliari,it Serie A,23.0,"MF,FW",925,2.8
+Lewis Ferguson,Bologna,it Serie A,24.0,MF,983,28.0
+Bruno Fernandes,Manchester Utd,eng Premier League,29.0,MF,3018,50.0
+Edimilson Fernandes,Brest,fr Ligue 1,28.0,"MF,DF",1105,3.0
+Mateus Fernandes,Southampton,eng Premier League,20.0,MF,2909,15.0
+Enzo Fernández,Chelsea,eng Premier League,23.0,MF,2947,75.0
+Jordan Ferri,Montpellier,fr Ligue 1,32.0,MF,1773,2.0
+Phil Foden,Manchester City,eng Premier League,24.0,"MF,FW",1777,100.0
+Youssouf Fofana,Milan,it Serie A,25.0,MF,2504,30.0
+Pablo Fornals,Betis,es La Liga,28.0,"MF,FW",1827,6.0
+Davide Frattesi,Inter,it Serie A,24.0,MF,1158,35.0
+Morten Frendrup,Genoa,it Serie A,23.0,MF,3103,20.0
+Remo Freuler,Bologna,it Serie A,32.0,MF,3204,5.0
+Chris Führich,Stuttgart,de Bundesliga,26.0,"MF,FW",1981,15.0
+Angelo Fulgini,Lens,fr Ligue 1,27.0,"MF,FW",1045,5.0
+Gianluca Gaetano,Cagliari,it Serie A,24.0,"MF,FW",1009,4.0
+Iñigo Ruiz de Galarreta,Athletic Club,es La Liga,30.0,MF,1477,3.0
+Conor Gallagher,Atlético Madrid,es La Liga,24.0,MF,1633,40.0
+Idrissa Gana Gueye,Everton,eng Premier League,34.0,MF,3063,1.5
+Aleix García,Leverkusen,de Bundesliga,27.0,MF,1455,20.0
+Alejandro Garnacho,Manchester Utd,eng Premier League,20.0,"MF,FW",2199,45.0
+James Garner,Everton,eng Premier League,23.0,"MF,DF",1594,18.0
+Gavi,Barcelona,es La Liga,19.0,"MF,FW",1085,60.0
+Yann Gboho,Toulouse,fr Ligue 1,23.0,"MF,FW",2333,8.0
+Yannick Gerhardt,Wolfsburg,de Bundesliga,30.0,"MF,DF",1518,2.5
+Morgan Gibbs-White,Nott'ham Forest,eng Premier League,24.0,MF,2803,50.0
+Armin Gigovic,Holstein Kiel,de Bundesliga,22.0,MF,1895,3.0
+Billy Gilmour,Napoli,it Serie A,23.0,MF,1177,20.0
+Gvidas Gineitis,Torino,it Serie A,20.0,MF,1430,6.0
+Aleksandr Golovin,Monaco,fr Ligue 1,28.0,"MF,FW",1153,20.0
+André Gomes,Lille,fr Ligue 1,31.0,MF,1276,6.0
+João Gomes,Wolves,eng Premier League,23.0,MF,2974,40.0
+Sergio Gómez,Real Sociedad,es La Liga,23.0,"MF,DF",2738,20.0
+Unai Gómez,Athletic Club,es La Liga,21.0,"MF,FW",1284,6.0
+Urko González,Espanyol,es La Liga,23.0,MF,1374,5.0
+Leon Goretzka,Bayern Munich,de Bundesliga,29.0,"MF,DF",1325,22.0
+Mario Götze,Eint Frankfurt,de Bundesliga,32.0,"MF,FW",1542,4.0
+Amine Gouiri,Rennes,fr Ligue 1,24.0,"MF,FW",1037,30.0
+Alberto Grassi,Empoli,it Serie A,29.0,MF,2203,1.8
+Ryan Gravenberch,Liverpool,eng Premier League,22.0,MF,3160,75.0
+Pascal Groß,Dortmund,de Bundesliga,33.0,"MF,DF",2327,5.0
+Nemanja Gudelj,Sevilla,es La Liga,32.0,"MF,DF",2493,3.0
+Gonçalo Guedes,Wolves,eng Premier League,27.0,"MF,FW",995,11.0
+Mattéo Guendouzi,Lazio,it Serie A,25.0,MF,3270,32.0
+Javier Guerra,Valencia,es La Liga,21.0,MF,2581,
+Ander Guevara,Alavés,es La Liga,27.0,MF,1947,3.5
+Pape Gueye,Villarreal,es La Liga,25.0,MF,2224,15.0
+Bruno Guimarães,Newcastle Utd,eng Premier League,26.0,MF,3271,80.0
+Arda Güler,Real Madrid,es La Liga,19.0,"MF,FW",1250,45.0
+İlkay Gündoğan,Manchester City,eng Premier League,33.0,MF,2223,5.0
+Jon Guridi,Alavés,es La Liga,29.0,"MF,FW",2080,3.0
+Janik Haberer,Union Berlin,de Bundesliga,30.0,"MF,DF",1696,2.5
+Amadou Haidara,RB Leipzig,de Bundesliga,26.0,MF,1320,16.0
+Liam Henderson,Empoli,it Serie A,28.0,MF,2337,
+Hernani,Parma,it Serie A,30.0,MF,1327,1.6
+Yangel Herrera,Girona,es La Liga,26.0,MF,2257,15.0
+Jack Hinshelwood,Brighton,eng Premier League,19.0,"MF,DF",1842,24.0
+Lewis Holtby,Holstein Kiel,de Bundesliga,33.0,MF,1238,0.5
+Will Hughes,Crystal Palace,eng Premier League,29.0,MF,2108,7.0
+Omari Hutchinson,Ipswich Town,eng Premier League,20.0,"MF,FW",2583,22.0
+Pierre Højbjerg,Marseille,fr Ligue 1,28.0,MF,2664,20.0
+Pablo Ibáñez,Osasuna,es La Liga,25.0,MF,1294,2.0
+Ivan Ilić,Torino,it Serie A,23.0,MF,920,16.0
+Jackson Irvine,St. Pauli,de Bundesliga,31.0,MF,2610,2.0
+Isco,Betis,es La Liga,32.0,MF,1547,6.0
+Lee Jae-sung,Mainz 05,de Bundesliga,31.0,MF,2650,2.5
+Kristijan Jakić,Augsburg,de Bundesliga,27.0,MF,2306,6.5
+Jordan James,Rennes,fr Ligue 1,20.0,MF,1178,8.0
+Vitaly Janelt,Brentford,eng Premier League,26.0,MF,2254,20.0
+Mikel Jauregizar,Athletic Club,es La Liga,20.0,MF,2244,30.0
+Joelinton,Newcastle Utd,eng Premier League,27.0,"MF,FW",2393,35.0
+Jofre,Espanyol,es La Liga,23.0,"MF,FW",2165,3.0
+Þórir Jóhann Helgason,Lecce,it Serie A,23.0,MF,1156,3.0
+Curtis Jones,Liverpool,eng Premier League,23.0,"MF,DF",1712,45.0
+Frenkie de Jong,Barcelona,es La Liga,27.0,MF,1143,45.0
+Joan Jordán,Alavés,es La Liga,30.0,MF,1414,2.5
+Antoine Joujou,Le Havre,fr Ligue 1,21.0,"MF,FW",943,2.0
+Hamed Junior Traorè,Auxerre,fr Ligue 1,24.0,MF,2093,20.0
+Stanko Jurić,Valladolid,es La Liga,27.0,MF,1729,1.2
+Daichi Kamada,Crystal Palace,eng Premier League,27.0,MF,1564,12.0
+Boubacar Kamara,Aston Villa,eng Premier League,24.0,MF,1726,40.0
+Kevin Kampl,RB Leipzig,de Bundesliga,33.0,MF,1593,3.5
+Yann Karamoh,Torino,it Serie A,26.0,"MF,FW",1046,1.8
+Atakan Karazor,Stuttgart,de Bundesliga,27.0,MF,2618,12.0
+Jesper Karlström,Udinese,it Serie A,29.0,MF,3186,4.0
+Yassine Kechta,Le Havre,fr Ligue 1,22.0,"MF,FW",2096,5.0
+Mandela Keita,Parma,it Serie A,22.0,MF,1826,12.0
+Aljoscha Kemlein,Union Berlin,de Bundesliga,19.0,MF,922,7.0
+Bilal El Khannouss,Leicester City,eng Premier League,20.0,"MF,FW",2182,28.0
+Rani Khedira,Union Berlin,de Bundesliga,30.0,MF,2723,2.5
+Joshua Kimmich,Bayern Munich,de Bundesliga,29.0,MF,2847,45.0
+Justin Kluivert,Bournemouth,eng Premier League,25.0,MF,2340,35.0
+Ansgar Knauff,Eint Frankfurt,de Bundesliga,22.0,"MF,DF",1597,15.0
+Magnus Knudsen,Holstein Kiel,de Bundesliga,23.0,MF,1850,2.5
+Koke,Atlético Madrid,es La Liga,32.0,MF,1926,8.0
+Amadou Koné,Reims,fr Ligue 1,19.0,MF,1293,4.0
+Manu Koné,Roma,it Serie A,23.0,MF,2572,40.0
+Teun Koopmeiners,Juventus,it Serie A,26.0,"MF,FW",1994,35.0
+Mateo Kovačić,Manchester City,eng Premier League,30.0,MF,2198,20.0
+Alex Král,Espanyol,es La Liga,26.0,MF,2714,6.0
+Andrej Kramarić,Hoffenheim,de Bundesliga,33.0,"MF,FW",2767,4.0
+Tom Krauß,Bochum,de Bundesliga,23.0,MF,1077,4.0
+Takefusa Kubo,Real Sociedad,es La Liga,23.0,"MF,FW",2372,30.0
+Dejan Kulusevski,Tottenham,eng Premier League,24.0,"MF,FW",2389,50.0
+Hugo Larsson,Eint Frankfurt,de Bundesliga,20.0,MF,2393,40.0
+Pierre Lees-Melou,Brest,fr Ligue 1,31.0,MF,1526,6.0
+Félix Lemaréchal,Strasbourg,fr Ligue 1,20.0,"MF,FW",1779,10.0
+Mario Lemina,Wolves,eng Premier League,30.0,"MF,DF",1364,7.5
+Johann Lepenant,Nantes,fr Ligue 1,21.0,MF,2048,6.0
+Jefferson Lerma,Crystal Palace,eng Premier League,29.0,"MF,DF",2274,10.0
+Jamie Leweling,Stuttgart,de Bundesliga,23.0,"MF,FW",1663,20.0
+Karol Linetty,Torino,it Serie A,29.0,MF,1540,1.8
+Samuel Lino,Atlético Madrid,es La Liga,24.0,"MF,DF",1552,22.0
+Giovani Lo Celso,Betis,es La Liga,28.0,"MF,FW",1457,15.0
+Stanislav Lobotka,Napoli,it Serie A,29.0,MF,2636,25.0
+Manuel Locatelli,Juventus,it Serie A,26.0,MF,2822,30.0
+Ruben Loftus-Cheek,Milan,it Serie A,28.0,MF,1037,10.0
+Ademola Lookman,Atalanta,it Serie A,26.0,"MF,FW",2247,60.0
+Diego López,Valencia,es La Liga,22.0,"MF,FW",2737,15.0
+Fermin López,Barcelona,es La Liga,21.0,"MF,FW",1252,50.0
+Unai López,Rayo Vallecano,es La Liga,28.0,MF,1707,2.5
+Anthony Losilla,Bochum,de Bundesliga,38.0,MF,1137,0.5
+Sandi Lovrić,Udinese,it Serie A,26.0,MF,2308,8.5
+Pol Lozano,Espanyol,es La Liga,24.0,MF,1943,5.0
+Saša Lukić,Fulham,eng Premier League,27.0,MF,2344,14.0
+Senne Lynen,Werder Bremen,de Bundesliga,25.0,MF,2733,9.0
+Alexis Mac Allister,Liverpool,eng Premier League,25.0,MF,2599,100.0
+James Maddison,Tottenham,eng Premier League,27.0,MF,1809,42.0
+Soungoutou Magassa,Monaco,fr Ligue 1,20.0,MF,1025,12.0
+Hugo Magnetti,Brest,fr Ligue 1,26.0,MF,2323,6.0
+Arne Maier,Augsburg,de Bundesliga,25.0,MF,938,4.0
+Kobbie Mainoo,Manchester Utd,eng Premier League,19.0,MF,1651,50.0
+Antoine Makoumbou,Cagliari,it Serie A,26.0,MF,2150,3.5
+Daniel Maldini,Monza,it Serie A,22.0,"MF,FW",1306,10.0
+Youssef Maleh,Empoli,it Serie A,25.0,MF,1510,3.2
+Rolando Mandragora,Fiorentina,it Serie A,27.0,MF,1856,12.0
+Orel Mangala,Everton,eng Premier League,26.0,MF,1261,18.0
+Pablo Marín,Real Sociedad,es La Liga,21.0,MF,1239,8.0
+Răzvan Marin,Cagliari,it Serie A,28.0,MF,1406,3.5
+Iván Martín,Girona,es La Liga,25.0,MF,2039,6.0
+Mario Martín,Valladolid,es La Liga,20.0,MF,1748,1.5
+Omar Mascarell,Mallorca,es La Liga,31.0,MF,1992,0.9
+Patrizio Masini,Genoa,it Serie A,23.0,MF,1538,6.0
+Han-Noah Massengo,Auxerre,fr Ligue 1,23.0,MF,1046,5.0
+Pape Matar Sarr,Tottenham,eng Premier League,21.0,MF,1913,32.0
+Nemanja Matić,Lyon,fr Ligue 1,35.0,MF,2010,2.0
+Jean Mattéo Bahoya,Eint Frankfurt,de Bundesliga,19.0,"MF,FW",921,17.0
+Azor Matusiwa,Rennes,fr Ligue 1,26.0,MF,2078,8.0
+John McGinn,Aston Villa,eng Premier League,29.0,"MF,FW",2223,16.0
+Weston McKennie,Juventus,it Serie A,25.0,"MF,DF",2310,22.0
+Dwight McNeil,Everton,eng Premier League,24.0,"MF,FW",1371,25.0
+Scott McTominay,Napoli,it Serie A,27.0,MF,2938,50.0
+Arthur Melo,Girona,es La Liga,27.0,MF,941,5.0
+Brais Méndez,Real Sociedad,es La Liga,27.0,MF,1531,22.0
+Mikel Merino,Arsenal,eng Premier League,28.0,"MF,FW",1586,35.0
+Luis Milla,Getafe,es La Liga,29.0,MF,2875,3.5
+Enzo Millot,Stuttgart,de Bundesliga,22.0,"MF,FW",1843,35.0
+Takumi Minamino,Monaco,fr Ligue 1,29.0,"MF,FW",2231,15.0
+Óscar Mingueza,Celta Vigo,es La Liga,25.0,"MF,DF",2729,20.0
+Fabio Miretti,Genoa,it Serie A,20.0,"MF,FW",1677,14.0
+Henrikh Mkhitaryan,Inter,it Serie A,35.0,MF,2328,4.0
+Luka Modrić,Real Madrid,es La Liga,38.0,MF,1827,4.0
+Jon Moncayola,Osasuna,es La Liga,26.0,MF,2099,7.0
+Ilaix Moriba,Celta Vigo,es La Liga,21.0,MF,2132,6.0
+Manu Morlanes,Mallorca,es La Liga,25.0,MF,1338,2.5
+Nikola Moro,Bologna,it Serie A,26.0,MF,1208,4.5
+Raúl Moro,Valladolid,es La Liga,21.0,"MF,FW",2341,7.5
+Sam Morsy,Ipswich Town,eng Premier League,32.0,MF,2751,0.5
+Aimen Moueffek,Saint-Étienne,fr Ligue 1,23.0,MF,1039,
+Louis Mouton,Saint-Étienne,fr Ligue 1,22.0,MF,1045,0.7
+Ngal'Ayel Mukau,Lille,fr Ligue 1,19.0,MF,1190,15.0
+Thomas Müller,Bayern Munich,de Bundesliga,34.0,"MF,FW",1225,6.0
+Marshall Munetsi,Wolves,eng Premier League,28.0,"MF,FW",1078,15.0
+Marshall Munetsi,Reims,fr Ligue 1,28.0,MF,1692,15.0
+Javier Muñoz,Las Palmas,es La Liga,29.0,"MF,DF",2588,
+Yunus Musah,Milan,it Serie A,21.0,"MF,FW",1571,20.0
+Jamal Musiala,Bayern Munich,de Bundesliga,21.0,MF,1798,140.0
+Junior Mwanga,Le Havre,fr Ligue 1,21.0,MF,952,6.0
+Sebastian Nanasi,Strasbourg,fr Ligue 1,22.0,"MF,FW",2107,18.0
+Roberto Navarro,Mallorca,es La Liga,22.0,"MF,FW",1278,
+Michel Ndary Adopo,Cagliari,it Serie A,24.0,MF,2409,4.0
+Rassoul Ndiaye,Le Havre,fr Ligue 1,22.0,MF,1061,2.0
+Wilfred Ndidi,Leicester City,eng Premier League,27.0,MF,2324,15.0
+Tanguy Ndombele,Nice,fr Ligue 1,27.0,MF,1131,7.0
+Paul Nebel,Mainz 05,de Bundesliga,21.0,MF,2345,24.0
+João Neves,Paris S-G,fr Ligue 1,19.0,"MF,DF",1844,80.0
+Yvan Neyou,Leganés,es La Liga,27.0,MF,2312,3.0
+Hans Nicolussi Caviglia,Venezia,it Serie A,24.0,MF,2861,8.5
+Saúl Ñíguez,Sevilla,es La Liga,29.0,MF,1553,3.0
+Felix Nmecha,Dortmund,de Bundesliga,23.0,MF,1509,28.0
+Antonio Nusa,RB Leipzig,de Bundesliga,19.0,"MF,DF",1558,28.0
+Rabby Nzingoula,Montpellier,fr Ligue 1,18.0,MF,1689,2.5
+Christian Nørgaard,Brentford,eng Premier League,30.0,MF,2819,11.0
+Matt O'Riley,Brighton,eng Premier League,23.0,MF,938,22.0
+Jens Odgaard,Bologna,it Serie A,25.0,"MF,FW",1952,12.0
+Dani Olmo,Barcelona,es La Liga,26.0,"MF,FW",1212,60.0
+Ado Onaiwu,Auxerre,fr Ligue 1,28.0,"MF,FW",957,1.5
+Amadou Onana,Aston Villa,eng Premier League,22.0,MF,1617,50.0
+Frank Onyeka,Augsburg,de Bundesliga,26.0,MF,2586,7.0
+Aimar Oroz,Osasuna,es La Liga,22.0,MF,2966,15.0
+Patrick Osterhage,Freiburg,de Bundesliga,24.0,MF,2267,10.0
+Elisha Owusu,Auxerre,fr Ligue 1,26.0,MF,2344,3.0
+Exequiel Palacios,Leverkusen,de Bundesliga,25.0,MF,1155,40.0
+Isaac Palazón Camacho,Rayo Vallecano,es La Liga,29.0,"MF,FW",2162,
+Cole Palmer,Chelsea,eng Premier League,22.0,"MF,FW",3191,120.0
+Lucas Paquetá,West Ham,eng Premier League,26.0,"MF,FW",2380,28.0
+Leandro Paredes,Roma,it Serie A,30.0,MF,1373,5.0
+Daniel Parejo,Villarreal,es La Liga,35.0,MF,2273,1.5
+Thomas Partey,Arsenal,eng Premier League,31.0,"MF,DF",2797,14.0
+Mario Pašalić,Atalanta,it Serie A,29.0,MF,1967,10.0
+Aleksandar Pavlovic,Bayern Munich,de Bundesliga,20.0,MF,1451,55.0
+Martín Payero,Udinese,it Serie A,25.0,MF,1381,5.5
+Nicolás Paz,Como,it Serie A,19.0,"MF,FW",2687,35.0
+Pedri,Barcelona,es La Liga,21.0,MF,2879,140.0
+Lorenzo Pellegrini,Roma,it Serie A,28.0,MF,1626,9.0
+Peque,Sevilla,es La Liga,21.0,"MF,FW",1134,3.5
+Andreas Pereira,Fulham,eng Premier League,28.0,MF,2013,18.0
+Carles Pérez,Getafe,es La Liga,26.0,"MF,FW",1431,2.0
+Kike Pérez,Venezia,it Serie A,27.0,MF,1114,2.8
+Kike Pérez,Valladolid,es La Liga,27.0,MF,1191,2.8
+Gaëtan Perrin,Auxerre,fr Ligue 1,28.0,"MF,FW",2691,8.0
+Máximo Perrone,Como,it Serie A,21.0,MF,1857,12.0
+Kalvin Phillips,Ipswich Town,eng Premier League,28.0,MF,1237,12.0
+Balthazar Pierret,Lecce,it Serie A,24.0,MF,1723,
+Yeremi Pino,Villarreal,es La Liga,21.0,"MF,FW",1934,
+Niccolò Pisilli,Roma,it Serie A,19.0,MF,1227,13.0
+Alassane Pléa,Gladbach,de Bundesliga,31.0,"MF,FW",1902,5.0
+Tommaso Pobega,Bologna,it Serie A,25.0,MF,1178,9.0
+Beñat Prados,Athletic Club,es La Liga,23.0,MF,1715,18.0
+Adrien Rabiot,Marseille,fr Ligue 1,29.0,MF,2485,25.0
+Hamza Rafia,Lecce,it Serie A,25.0,MF,1058,1.7
+Ylber Ramadani,Lecce,it Serie A,28.0,MF,1807,1.8
+Tijjani Reijnders,Milan,it Serie A,26.0,MF,3128,60.0
+Rocco Reitz,Gladbach,de Bundesliga,22.0,MF,1830,15.0
+Nicolai Remberg,Holstein Kiel,de Bundesliga,24.0,MF,2417,3.0
+Elvis Rexhbeçaj,Augsburg,de Bundesliga,26.0,MF,1785,3.5
+Samuele Ricci,Torino,it Serie A,22.0,MF,2825,30.0
+Declan Rice,Arsenal,eng Premier League,25.0,MF,2825,120.0
+Amir Richardson,Fiorentina,it Serie A,22.0,MF,1024,8.5
+Luis Rioja,Valencia,es La Liga,30.0,"MF,FW",2831,2.0
+Marc Roca,Betis,es La Liga,27.0,MF,906,6.0
+Óscar Rodríguez Arnaiz,Leganés,es La Liga,26.0,"MF,FW",1330,2.0
+Damián Rodríguez,Celta Vigo,es La Liga,21.0,MF,927,0.5
+Dani Rodríguez,Mallorca,es La Liga,36.0,"MF,FW",2162,0.8
+Guido Rodríguez,West Ham,eng Premier League,30.0,MF,1149,10.0
+Kirian Rodríguez,Las Palmas,es La Liga,28.0,MF,1758,1.0
+Merlin Röhl,Freiburg,de Bundesliga,22.0,"MF,FW",965,12.0
+Oriol Romeu,Girona,es La Liga,32.0,MF,1356,1.2
+Valentin Rongier,Marseille,fr Ligue 1,29.0,"MF,DF",1562,9.0
+Marten de Roon,Atalanta,it Serie A,33.0,"MF,DF",3058,5.0
+Pablo Rosario,Nice,fr Ligue 1,27.0,"MF,DF",1775,8.0
+Nicolò Rovella,Lazio,it Serie A,22.0,MF,2718,30.0
+Fabián Ruiz Peña,Paris S-G,fr Ligue 1,28.0,MF,1923,40.0
+Georginio Rutter,Brighton,eng Premier League,22.0,"MF,FW",1656,32.0
+Marcel Sabitzer,Dortmund,de Bundesliga,30.0,MF,1616,8.0
+Manolis Saliakas,St. Pauli,de Bundesliga,27.0,"MF,DF",2314,3.0
+Lazar Samardzic,Atalanta,it Serie A,22.0,MF,1169,17.0
+Albert Sambi Lokonga,Sevilla,es La Liga,24.0,MF,1471,8.0
+Oihan Sancet,Athletic Club,es La Liga,24.0,MF,1620,60.0
+Antonio Sánchez,Mallorca,es La Liga,27.0,"MF,DF",1395,2.5
+Iván Sánchez,Valladolid,es La Liga,31.0,"MF,FW",1404,0.6
+Juanlu Sánchez,Sevilla,es La Liga,20.0,"MF,DF",1722,12.0
+Philipp Sander,Gladbach,de Bundesliga,26.0,MF,1400,4.0
+Kaishu Sano,Mainz 05,de Bundesliga,23.0,MF,3043,20.0
+Baptiste Santamaria,Nice,fr Ligue 1,29.0,MF,927,7.0
+Andrey Santos,Strasbourg,fr Ligue 1,20.0,MF,2855,35.0
+Ismaila Sarr,Crystal Palace,eng Premier League,26.0,MF,2711,25.0
+Téji Savanier,Montpellier,fr Ligue 1,32.0,MF,2363,9.0
+András Schäfer,Union Berlin,de Bundesliga,25.0,MF,1534,5.0
+Romano Schmid,Werder Bremen,de Bundesliga,24.0,MF,2834,17.0
+Jan Schöppner,Heidenheim,de Bundesliga,25.0,MF,2681,4.0
+Nicolas Seiwald,RB Leipzig,de Bundesliga,23.0,"MF,DF",2084,18.0
+Suat Serdar,Hellas Verona,it Serie A,27.0,MF,1376,4.5
+Vincent Sierro,Toulouse,fr Ligue 1,28.0,MF,2402,4.0
+Bernardo Silva,Manchester City,eng Premier League,29.0,"MF,FW",2670,38.0
+Giuliano Simeone,Atlético Madrid,es La Liga,21.0,MF,1926,35.0
+Xavi Simons,RB Leipzig,de Bundesliga,21.0,MF,2150,70.0
+Ibrahima Sissoko,Bochum,de Bundesliga,26.0,MF,2610,6.0
+Ellyes Skhiri,Eint Frankfurt,de Bundesliga,29.0,MF,2231,7.5
+Oliver Skipp,Leicester City,eng Premier League,23.0,MF,1129,10.0
+Steven Skrzybski,Holstein Kiel,de Bundesliga,31.0,"MF,FW",1323,
+Emile Smith Rowe,Fulham,eng Premier League,24.0,MF,2043,30.0
+Simon Sohm,Parma,it Serie A,23.0,MF,2989,5.0
+Alex Sola,Getafe,es La Liga,25.0,"MF,FW",1029,2.5
+Carlos Soler,West Ham,eng Premier League,27.0,"MF,FW",1409,18.0
+Hugo Sotelo,Celta Vigo,es La Liga,20.0,MF,1254,4.0
+Tomáš Souček,West Ham,eng Premier League,29.0,MF,2567,18.0
+Matìas Soulé,Roma,it Serie A,21.0,"MF,DF",1781,30.0
+Boubakary Soumaré,Leicester City,eng Premier League,25.0,MF,2171,14.0
+Djibril Sow,Sevilla,es La Liga,27.0,MF,2062,7.5
+Anton Stach,Hoffenheim,de Bundesliga,25.0,"MF,DF",2585,14.0
+Jens Stage,Werder Bremen,de Bundesliga,27.0,MF,2204,14.0
+Angelo Stiller,Stuttgart,de Bundesliga,23.0,MF,2741,45.0
+Kevin Stöger,Gladbach,de Bundesliga,30.0,MF,1551,3.5
+Luka Sučić,Real Sociedad,es La Liga,21.0,MF,1792,15.0
+Tomáš Suslov,Hellas Verona,it Serie A,22.0,"MF,FW",2080,6.0
+Mattias Svanberg,Wolfsburg,de Bundesliga,25.0,MF,1219,12.0
+Dominik Szoboszlai,Liverpool,eng Premier League,23.0,MF,2491,80.0
+Renato Tapia,Leganés,es La Liga,29.0,"MF,DF",2424,2.0
+Florian Tardieu,Saint-Étienne,fr Ligue 1,32.0,MF,1252,0.6
+Oussama Targhalline,Le Havre,fr Ligue 1,22.0,MF,990,4.0
+Álvaro Tejero,Espanyol,es La Liga,28.0,"MF,DF",1238,1.8
+Nathan Tella,Leverkusen,de Bundesliga,25.0,"MF,FW",1359,15.0
+Ramón Terrats,Getafe,es La Liga,23.0,"MF,FW",1219,4.0
+Tanner Tessmann,Lyon,fr Ligue 1,22.0,MF,1234,6.0
+Adrien Thomasson,Lens,fr Ligue 1,30.0,MF,2615,5.0
+Morten Thorsby,Genoa,it Serie A,28.0,"MF,FW",1898,3.0
+Khéphren Thuram,Juventus,it Serie A,23.0,MF,2326,40.0
+Youri Tielemans,Aston Villa,eng Premier League,27.0,MF,3026,38.0
+Corentin Tolisso,Lyon,fr Ligue 1,29.0,MF,2329,12.0
+Sandro Tonali,Newcastle Utd,eng Premier League,24.0,MF,2630,60.0
+Lucas Torró,Osasuna,es La Liga,30.0,MF,2957,3.0
+Abdoulaye Touré,Le Havre,fr Ligue 1,30.0,MF,2324,3.0
+Philipp Treu,St. Pauli,de Bundesliga,23.0,"MF,DF",2881,5.0
+Beñat Turrientes,Real Sociedad,es La Liga,22.0,MF,942,10.0
+Manuel Ugarte Ribeiro,Manchester Utd,eng Premier League,23.0,MF,1785,45.0
+Lesley Ugochukwu,Southampton,eng Premier League,20.0,MF,1655,18.0
+Óscar Valentín,Rayo Vallecano,es La Liga,29.0,MF,1835,2.5
+Federico Valverde,Real Madrid,es La Liga,26.0,"MF,DF",3032,130.0
+José Luis García Vayá,Valencia,es La Liga,25.0,MF,1742,
+Jordan Veretout,Lyon,fr Ligue 1,31.0,MF,1553,4.0
+Arthur Vermeeren,RB Leipzig,de Bundesliga,19.0,MF,1572,22.0
+Mikel Vesga,Athletic Club,es La Liga,31.0,MF,988,2.5
+Vitinha,Paris S-G,fr Ligue 1,24.0,MF,2042,8.0
+Nikola Vlašić,Torino,it Serie A,26.0,"MF,FW",2117,8.0
+Paul Wanner,Heidenheim,de Bundesliga,18.0,"MF,FW",1771,18.0
+James Ward-Prowse,West Ham,eng Premier League,29.0,MF,1039,8.0
+Julian Weigl,Gladbach,de Bundesliga,28.0,MF,2881,6.0
+Adam Wharton,Crystal Palace,eng Premier League,20.0,MF,1318,45.0
+Joe Willock,Newcastle Utd,eng Premier League,24.0,"MF,FW",1086,22.0
+Patrick Wimmer,Wolfsburg,de Bundesliga,23.0,"MF,FW",1770,15.0
+Harry Winks,Leicester City,eng Premier League,28.0,MF,1538,9.0
+Florian Wirtz,Leverkusen,de Bundesliga,21.0,"MF,FW",2351,140.0
+Dani de Wit,Bochum,de Bundesliga,26.0,"MF,FW",1153,2.5
+Jeong Woo-yeong,Union Berlin,de Bundesliga,24.0,"MF,FW",1263,4.0
+Granit Xhaka,Leverkusen,de Bundesliga,31.0,MF,2888,12.0
+Yehor Yarmoliuk,Brentford,eng Premier League,20.0,MF,1450,
+Ryan Yates,Nott'ham Forest,eng Premier League,26.0,MF,1915,12.0
+Warren Zaïre-Emery,Paris S-G,fr Ligue 1,18.0,"MF,DF",2050,55.0
+Denis Zakaria,Monaco,fr Ligue 1,27.0,MF,2144,30.0
+Andre-Frank Zambo Anguissa,Napoli,it Serie A,28.0,MF,2852,27.0
+Piotr Zieliński,Inter,it Serie A,30.0,MF,980,10.0
+Martín Zubimendi,Real Sociedad,es La Liga,25.0,MF,2962,60.0
+Martin Ødegaard,Arsenal,eng Premier League,25.0,MF,2325,85.0

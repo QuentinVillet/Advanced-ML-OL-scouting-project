@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#1746A2"
+backgroundColor = "#F1F4F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0E1B2C"
+borderColor = "#CBD5E1"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap"
+
+[client]
+toolbarMode = "minimal"

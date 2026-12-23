@@ -10,12 +10,12 @@ PLAYERS = [                         # players to find replacements for (part of 
     "Nicolás Tagliafico",           # defender
 ]
 MAX_AGE = 30                        # oldest age in the shortlist. From real life it seems players 30 or older do not perform as well
+MAX_VALUE = 25                      # most we can spend on a player, in million euros (None = no limit)
 TOP = 10                            # shortlist length
 TEAM_WEIGHT = 0.5                   # how much team style counts (0 = ignore it) I went with 50% as first number not 100% if its the best.
-MAX_VALUE = 25                      # most we can spend, in million euros (None = no limit)
 
 DATA_PATH = "data/players_2024_25.csv"
-VALUES_PATH = "app_data/market_values.csv"   # made by market_values.py
+VALUES_PATH = "app_data/market_values.csv"   # Transfermarkt values, made by market_values.py
 MIN_MINUTES = 900
 
 # Per-90 counts, divided by the player's team average (1.0 = team average).
@@ -40,6 +40,8 @@ MODEL_CHOICE = {"MF": ("tied", 5), "FW": None, "DF": None}
 def load_data():
     df = pd.read_csv(DATA_PATH).copy()
     df["Pos_main"] = df["Pos"].str.split(",").str[0]
+
+    # market value in million euros (empty if the player was not found on Transfermarkt)
     values = pd.read_csv(VALUES_PATH)[["Player", "Born", "value_m"]]
     df = df.merge(values, on=["Player", "Born"], how="left")
     return df
@@ -64,6 +66,7 @@ def player_features(df, pos):
         X["box_share"] = (players["Att Pen"] / players["Touches"]).values
     if "pass_length" in RATES[pos]:
         X["pass_length"] = (players["TotDist"] / players["Cmp"]).values
+
     info = players[["Player", "Squad", "Comp", "Age", "Pos", "Min", "value_m"]]
     keep = X.notna().all(axis=1).values          # e.g. a forward with no shots has no shot_dist
     return X[keep].reset_index(drop=True), info[keep].reset_index(drop=True)
@@ -137,7 +140,7 @@ def recommend(i, X_scaled, info, proba, team_dist, team=TEAM, max_age=MAX_AGE, m
     # can play the role, not already in the team, young enough, not the player himself
     keep = (out["p_role"] >= 0.3) & (out["Squad"] != team) & (out["Age"] <= max_age) & (out.index != i)
     if max_value is not None:
-        keep = keep & (out["value_m"] <= max_value)      # players without a value are left out
+        keep = keep & (out["value_m"] <= max_value)      # players without a value are left out too
     return out[keep].sort_values("score").head(top).round(2)
 
 def main():
