@@ -15,7 +15,6 @@ TEAM_WEIGHT = 0.5                   # how much team style counts (0 = ignore it)
 
 DATA_PATH = "data/players_2024_25.csv"
 MIN_MINUTES = 900
-TEAM = "Lyon"
 
 # Per-90 counts, divided by the player's team average (1.0 = team average).
 COUNTS = {
